@@ -1,5 +1,6 @@
 
 # Installation
+See [Original Source](https://tswact.wordpress.com/using-the-plugin/) by @JustBoorish
 ## Installing Advanced Combat Tracker (ACT)
 
 If you already have ACT installed then please go down to the “Download the plugin” section below.
