@@ -8,4 +8,7 @@ TSW is _The Secret Wold_, its kinda the 1.0 from SWL.
 Yes it will! Just make sure that you pick the correct combat log.
 
 **I often have double dps lines. eg `Player's Pharao's`**
-Make sure, that you have the latest version. is it still there, please make a Pull request and at the Combat Log with that issue.
+Make sure, that you have the latest version. Is it still there, please make a Pull request and add the Combat Log with that issue.
+
+**My english is bad, can i describe the issue in french or german?**
+Of course, describe the issue as best you can.
