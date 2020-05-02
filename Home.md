@@ -15,5 +15,8 @@ Of course, describe the issue as best you can.
 
 **What is the ingame command to turn on the combat logging?**
 * English client `/logcombat on` & `/logcombat off`
-* French client `/compterendu on` &`/compterendu off`
+* French client `/compterendu on`
 * German client `/kampfaufz an` & `/kampfaufz aus`
+
+**Instructions en français avec photos?**
+[Cabal - In Extremis](http://www.in-extremis.fr/add-on-et-script/add-on/act-advanced-combat-tracker/)
