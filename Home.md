@@ -12,3 +12,8 @@ Make sure, that you have the latest version. Is it still there, please make a Pu
 
 **My english is bad, can i describe the issue in french or german?**
 Of course, describe the issue as best you can.
+
+**What is the ingame command to turn on the combat logging?**
+* English client `/logcombat on` & `/logcombat on`
+* French client `/compterendu on` &`/compterendu on`
+* German client `/kampfaufz an` & `/kampfaufz an`
